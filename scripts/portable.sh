@@ -39,11 +39,11 @@ if [ "$TARGET" = linux-x64 ]; then
   if have findmnt && findmnt -no OPTIONS --target "$ROOT" 2>/dev/null | tr ',' '\n' | grep -qx noexec; then
     fail "The drive is mounted noexec. Remount it with exec before running DeepSeek Harness."
   fi
-  URL='https://nodejs.org/dist/v24.22.1/node-v24.22.1-linux-x64.tar.xz'
-  HASH='6c172a9ab6718f7b801fb5a7bd486af2ee5e32758086a04b84fcce2aa77095e6'
+  URL='https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.xz'
+  HASH='e18f625c59096773a08eabc889e41a9b44a265478ca3ad36441b66f8216dde17'
 else
-  URL='https://nodejs.org/dist/v24.22.1/node-v24.22.1-darwin-arm64.tar.xz'
-  HASH='654ba79de6155647e22321932b45f2a1ccb705976cc337c9b8e278beb085a628'
+  URL='https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.xz'
+  HASH='b44dda7ea8b483f634fc68905757ce3f75f20a52467d748a12dfc364eb605960'
 fi
 
 if [ ! -x "$NODE" ]; then

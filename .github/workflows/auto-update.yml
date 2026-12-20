@@ -27,7 +27,7 @@ jobs:
           ref: main
       - uses: actions/setup-node@v7
         with:
-          node-version: '24.22.1'
+          node-version: '24.24.0'
           registry-url: https://registry.npmjs.org
       - id: update
         name: Detect and prepare a forward DeepSeek Harness update
