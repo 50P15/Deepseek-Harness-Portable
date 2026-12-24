@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "portableVersion": "1.1.7",
+  "portableVersion": "1.1.8",
   "deepseekHarness": {
     "package": "@deepseek-ai/dsh",
     "updateChannel": "next",
-    "version": "0.3.0-rc.4",
+    "version": "0.3.0-rc.5",
     "repositoryCommit": null,
-    "integrity": "sha512-oFCpk2UMNSwwVECCq7HIbOD7zwg7z9CXkaDKXhUd00AdsE7fG6WFd4P32AN+qmO+uwvloK5QqHMReu1823p37Q=="
+    "integrity": "sha512-EhmlJGikusfAdsk1JNXL6xZB56KL534ABYAzPFAX+/iRoiJuWrFE1ODtIp3goasOMCK6bVOShf0CNhHvO3K85g=="
   },
   "node": {
     "version": "24.24.0",
@@ -25,7 +25,7 @@
   },
   "pnpm": "12.15.0",
   "allowScripts": {
-    "@deepseek-ai/dsh-subprocess-local@0.3.0-rc.4": true,
+    "@deepseek-ai/dsh-subprocess-local@0.3.0-rc.5": true,
     "koffi@3.1.1": true,
     "node-pty@1.2.0-beta.15": true,
     "pnpm@12.15.0": true,
@@ -43,7 +43,7 @@
   "dependencyLock": {
     "path": "locks/package-lock.json",
     "url": "package-lock.json",
-    "sha256": "0ebeca6756289c1b6810fd8cbcc57b3da56b8fd7a5b17477111155c263285645"
+    "sha256": "921bbba4b9462c6e4c6a8e7a31fbe61c8f81e47dc0161e3b4e1f7d8b84ae8422"
   },
   "release": {
     "repository": "50P15/Deepseek-Harness-Portable",
